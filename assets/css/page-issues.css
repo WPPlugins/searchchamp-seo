@@ -1,0 +1,81 @@
+/**
+ * SearchChamp SEO — Page Issues panel (post editor meta box).
+ *
+ * Replaces the previously-inline <style> block in AtlioSEO_Page_Issues::render()
+ * (wordpress.org review round 1, item 2). Enqueued by
+ * AtlioSEO_Page_Issues::enqueue_assets() on the post editor only.
+ */
+
+#atlio-page-issues-list {
+	list-style: none;
+	padding: 0;
+}
+
+#atlio-page-issues-list li {
+	border: 1px solid #e2e4e7;
+	border-left-width: 4px;
+	border-radius: 4px;
+	padding: 8px 10px;
+	margin-bottom: 6px;
+}
+
+#atlio-page-issues-list li.sev-critical {
+	border-left-color: #ef4444;
+}
+
+#atlio-page-issues-list li.sev-warn {
+	border-left-color: #f59e0b;
+}
+
+#atlio-page-issues-list li.sev-info {
+	border-left-color: #3b82f6;
+}
+
+.atlio-issue-sev {
+	display: inline-block;
+	font-size: 10px;
+	font-weight: 700;
+	text-transform: uppercase;
+	padding: 1px 6px;
+	border-radius: 3px;
+	color: #fff;
+	margin-right: 6px;
+	vertical-align: middle;
+}
+
+.atlio-issue-sev.sev-critical {
+	background: #ef4444;
+}
+
+.atlio-issue-sev.sev-warn {
+	background: #f59e0b;
+}
+
+.atlio-issue-sev.sev-info {
+	background: #3b82f6;
+}
+
+.atlio-issue-title {
+	font-weight: 600;
+}
+
+.atlio-issue-desc {
+	font-size: 12px;
+	color: #50575e;
+	margin: 3px 0 0;
+}
+
+.atlio-issue-fix {
+	font-size: 12px;
+	color: #0d9488;
+	margin: 4px 0 0;
+}
+
+.atlio-issue-meta-tag {
+	font-size: 10px;
+	color: #7c3aed;
+	border: 1px solid #c4b5fd;
+	border-radius: 3px;
+	padding: 0 5px;
+	margin-left: 6px;
+}

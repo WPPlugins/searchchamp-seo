@@ -1,0 +1,42 @@
+/**
+ * Atlio SEO — posts list (edit.php) Atlio column badge.
+ */
+
+.column-atlio_seo {
+	width: 120px;
+}
+
+.atlio-seo-score {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 12px;
+	font-weight: 600;
+	padding: 2px 8px;
+	border-radius: 12px;
+	line-height: 1.6;
+	white-space: nowrap;
+}
+
+.atlio-seo-score__num {
+	font-variant-numeric: tabular-nums;
+}
+
+.atlio-seo-score--complete {
+	background: #edfaef;
+	color: #0a7a29;
+}
+
+.atlio-seo-score--partial {
+	background: #fef6e7;
+	color: #9a6700;
+}
+
+.atlio-seo-score--empty {
+	background: #fdecec;
+	color: #b32020;
+}
+
+.atlio-seo-fix-link {
+	font-weight: 500;
+}

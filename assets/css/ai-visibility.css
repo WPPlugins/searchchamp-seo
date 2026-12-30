@@ -1,0 +1,43 @@
+/**
+ * Atlio SEO — AI Visibility page styles.
+ *
+ * Layers on top of admin.css (which defines the --atlio-* palette variables on
+ * .atlio-seo-admin). No hardcoded hex outside the shared palette.
+ */
+
+.atlio-av-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin: 12px 0 18px;
+}
+
+.atlio-av-meta {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.atlio-av-domain {
+	font-weight: 600;
+	color: var(--atlio-text);
+}
+
+.atlio-av-controls {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.atlio-av-engines,
+.atlio-av-bots,
+.atlio-av-crawls {
+	max-width: 960px;
+	margin: 8px 0 20px;
+}
+
+.atlio-av-error {
+	max-width: 760px;
+}

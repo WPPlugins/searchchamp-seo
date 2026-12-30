@@ -1,0 +1,2344 @@
+# Copyright (C) 2026 SearchChamp
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-27T12:44:35+00:00\n"
+"Project-Id-Version: SearchChamp SEO 0.13.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/searchchamp-seo\n"
+"X-Domain: searchchamp-seo\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: atlio-seo.php:3
+#: includes/class-admin.php:71
+#: includes/class-admin.php:604
+#: includes/class-dashboard-widget.php:28
+#: includes/class-posts-list.php:77
+#: includes/class-posts-list.php:81
+#: includes/class-seo-meta.php:130
+#: assets/js/gutenberg-sidebar.js:199
+#: assets/js/gutenberg-sidebar.js:202
+msgid "SearchChamp SEO"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: atlio-seo.php:4
+msgid "https://searchchamp.com/wordpress-plugin/searchchamp-seo"
+msgstr ""
+
+#. Description of the plugin
+#: atlio-seo.php:5
+msgid "Connect your WordPress site to SearchChamp for AI-powered SEO analysis, one-click audit fixes, content optimization, and AI-search visibility."
+msgstr ""
+
+#. Author of the plugin
+#: atlio-seo.php:9
+msgid "SearchChamp"
+msgstr ""
+
+#. Author URI of the plugin
+#: atlio-seo.php:10
+msgid "https://searchchamp.com"
+msgstr ""
+
+#: atlio-seo.php:73
+msgid "SearchChamp SEO is installed twice."
+msgstr ""
+
+#: atlio-seo.php:75
+msgid "Two copies of this plugin are active (most likely the wordpress.org version alongside an older direct download). Only the first one loaded is running. Deactivate and delete the duplicate under Plugins to clear this notice — your settings and history are shared and will not be affected."
+msgstr ""
+
+#: includes/class-admin.php:152
+msgid "Testing…"
+msgstr ""
+
+#: includes/class-admin.php:153
+msgid "Connecting…"
+msgstr ""
+
+#: includes/class-admin.php:154
+#: includes/class-admin.php:929
+#: includes/class-admin.php:932
+msgid "Test Connection"
+msgstr ""
+
+#: includes/class-admin.php:155
+msgid "Connected ✓"
+msgstr ""
+
+#: includes/class-admin.php:156
+#: includes/class-admin.php:651
+msgid "Awaiting activation"
+msgstr ""
+
+#: includes/class-admin.php:157
+msgid "Disconnected / Reauth needed"
+msgstr ""
+
+#: includes/class-admin.php:158
+msgid "Connection failed ✗"
+msgstr ""
+
+#: includes/class-admin.php:159
+#: includes/class-fix-history.php:755
+#: includes/class-readiness.php:242
+msgid "Request error — check browser console"
+msgstr ""
+
+#: includes/class-admin.php:160
+msgid "Copied ✓"
+msgstr ""
+
+#: includes/class-admin.php:161
+msgid "Copy failed — use keyboard shortcut"
+msgstr ""
+
+#: includes/class-admin.php:162
+msgid "Could not retrieve secret"
+msgstr ""
+
+#: includes/class-admin.php:163
+#: includes/class-admin.php:219
+msgid "Request error"
+msgstr ""
+
+#: includes/class-admin.php:164
+msgid "Rotate the signing secret and reconnect? Any in-flight pushes signed with the old secret will be rejected."
+msgstr ""
+
+#: includes/class-admin.php:165
+#: includes/class-admin.php:216
+msgid "Reconnecting…"
+msgstr ""
+
+#: includes/class-admin.php:166
+msgid "Reconnected — secret rotated ✓"
+msgstr ""
+
+#: includes/class-admin.php:167
+msgid "Reconnect failed"
+msgstr ""
+
+#: includes/class-admin.php:168
+msgid "Disconnect this site from SearchChamp? Local credentials will be removed and the connection revoked on SearchChamp."
+msgstr ""
+
+#: includes/class-admin.php:169
+msgid "Disconnecting…"
+msgstr ""
+
+#: includes/class-admin.php:170
+msgid "Disconnected. Reloading…"
+msgstr ""
+
+#: includes/class-admin.php:171
+msgid "Disconnect failed"
+msgstr ""
+
+#: includes/class-admin.php:172
+msgid "Select default share image"
+msgstr ""
+
+#: includes/class-admin.php:173
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-admin.php:217
+msgid "Reconnected ✓"
+msgstr ""
+
+#: includes/class-admin.php:218
+msgid "Reconnect failed — update your Site Key in settings."
+msgstr ""
+
+#: includes/class-admin.php:240
+#: includes/class-admin.php:241
+#: includes/class-fix-history.php:1079
+msgid "Fix History"
+msgstr ""
+
+#: includes/class-admin.php:513
+msgid "never"
+msgstr ""
+
+#: includes/class-admin.php:516
+msgid "Not selected"
+msgstr ""
+
+#: includes/class-admin.php:609
+msgid "AI-access robots.txt rules are inert on this site."
+msgstr ""
+
+#: includes/class-admin.php:610
+msgid "A physical robots.txt file exists at your site root, so your web server serves it directly and WordPress (including this plugin) never runs for that request. Remove the physical file to let SearchChamp manage AI-crawler access rules, or add them to your existing file manually."
+msgstr ""
+
+#: includes/class-admin.php:621
+#: includes/class-admin.php:631
+msgid "Connected"
+msgstr ""
+
+#: includes/class-admin.php:622
+msgid "Connection health"
+msgstr ""
+
+#: includes/class-admin.php:626
+msgid "Site"
+msgstr ""
+
+#: includes/class-admin.php:630
+msgid "Workspace"
+msgstr ""
+
+#: includes/class-admin.php:634
+#: includes/class-dashboard-widget.php:259
+msgid "Project"
+msgstr ""
+
+#: includes/class-admin.php:638
+msgid "Plugin version"
+msgstr ""
+
+#: includes/class-admin.php:642
+msgid "Last ping"
+msgstr ""
+
+#: includes/class-admin.php:653
+msgid "Reauth needed"
+msgstr ""
+
+#: includes/class-admin.php:655
+#: includes/class-ai-visibility.php:467
+msgid "Not connected"
+msgstr ""
+
+#: includes/class-admin.php:657
+msgid "Connect this site to SearchChamp SEO"
+msgstr ""
+
+#: includes/class-admin.php:660
+msgid "Paste your Site Key from the SearchChamp dashboard (Integrations → WordPress → Generate)."
+msgstr ""
+
+#: includes/class-admin.php:661
+msgid "Click Test Connection to verify — no save required."
+msgstr ""
+
+#: includes/class-admin.php:662
+msgid "Click Save Settings to activate the connection."
+msgstr ""
+
+#: includes/class-admin.php:665
+msgid "This site has started connecting but has not finished activating. Save your Site Key to complete activation."
+msgstr ""
+
+#: includes/class-admin.php:667
+msgid "Please check your Site Key and reconnect."
+msgstr ""
+
+#: includes/class-admin.php:681
+msgid "Site Key"
+msgstr ""
+
+#: includes/class-admin.php:694
+msgid "Your Site Key from the SearchChamp SEO dashboard — Integrations → WordPress → Generate."
+msgstr ""
+
+#: includes/class-admin.php:702
+msgid "Webhook Secret"
+msgstr ""
+
+#: includes/class-admin.php:708
+msgid "Copy"
+msgstr ""
+
+#: includes/class-admin.php:711
+msgid "Auto-generated secret used to authenticate fix requests from SearchChamp SEO. Never share this."
+msgstr ""
+
+#: includes/class-admin.php:718
+msgid "Default Project"
+msgstr ""
+
+#: includes/class-admin.php:723
+msgid "— Select a project —"
+msgstr ""
+
+#: includes/class-admin.php:744
+msgid "Save Site Key first to load projects"
+msgstr ""
+
+#: includes/class-admin.php:749
+msgid "The SearchChamp SEO project associated with this WordPress site."
+msgstr ""
+
+#: includes/class-admin.php:756
+#: includes/class-readiness.php:2082
+msgid "AI Crawler Tracking"
+msgstr ""
+
+#: includes/class-admin.php:769
+msgid "Report AI bot visits (GPTBot, ClaudeBot, PerplexityBot, Bytespider…) to SearchChamp."
+msgstr ""
+
+#: includes/class-admin.php:776
+msgid "Tracking active — bot visits are being reported."
+msgstr ""
+
+#: includes/class-admin.php:780
+msgid "Enabled, but not yet provisioned. Save settings with a valid Site Key to activate."
+msgstr ""
+
+#: includes/class-admin.php:784
+msgid "No code needed. See which AI bots crawl your content in SearchChamp → AI Visibility → Crawler Logs. Note: full-page cache plugins/CDNs may hide some bot hits."
+msgstr ""
+
+#: includes/class-admin.php:792
+#: includes/class-readiness.php:2152
+msgid "Markdown Twins"
+msgstr ""
+
+#: includes/class-admin.php:805
+msgid "Serve a Markdown version of each page at /markdown/<path>.md"
+msgstr ""
+
+#. translators: %s: URL path prefix, e.g. "markdown".
+#: includes/class-admin.php:812
+#, php-format
+msgid "Active — twins are served under /%s/. Faithful Markdown rendering (no AI)."
+msgstr ""
+
+#: includes/class-admin.php:817
+msgid "Faithful Markdown rendering (no AI) that makes pages easier for AI crawlers to read. This improves machine-readability; it does not by itself guarantee citation or ranking."
+msgstr ""
+
+#: includes/class-admin.php:825
+#: includes/class-readiness.php:2210
+msgid "IndexNow"
+msgstr ""
+
+#: includes/class-admin.php:838
+msgid "Notify Bing instantly when a post is published or updated (Bing → ChatGPT/Copilot only)."
+msgstr ""
+
+#: includes/class-admin.php:842
+msgid "Active — new/updated posts are submitted to IndexNow on publish. This reaches Bing and the IndexNow-participant engines only; it does NOT submit to Google, Gemini, Perplexity, or Claude."
+msgstr ""
+
+#: includes/class-admin.php:846
+msgid "Off by default. Fast-path indexing signal to Bing (and Bing-derived AI surfaces: ChatGPT Search, Microsoft Copilot) only — never a substitute for broader AI-search visibility."
+msgstr ""
+
+#: includes/class-admin.php:854
+msgid "Default Share Image"
+msgstr ""
+
+#: includes/class-admin.php:867
+msgid "Choose image"
+msgstr ""
+
+#: includes/class-admin.php:869
+msgid "Used as the og:image fallback when a page has no Featured Image. The per-page “Set OG image” fix uses the page’s Featured Image first, then this default."
+msgstr ""
+
+#: includes/class-admin.php:890
+msgid "Advanced settings"
+msgstr ""
+
+#: includes/class-admin.php:896
+msgid "API URL (gateway)"
+msgstr ""
+
+#. translators: 1: default URL, 2: dev URL
+#: includes/class-admin.php:912
+#, php-format
+msgid "Leave on the default production gateway (%1$s) unless you are testing against development (%2$s)."
+msgstr ""
+
+#: includes/class-admin.php:924
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-admin.php:930
+msgid "Click to verify the site is reachable without saving."
+msgstr ""
+
+#: includes/class-admin.php:938
+#: includes/class-admin.php:1377
+msgid "Reconnect"
+msgstr ""
+
+#: includes/class-admin.php:940
+msgid "Rotate the webhook signing secret and re-exchange your Site Key. Only do this if the secret was leaked or pushes stopped working — a routine settings save no longer rotates the secret."
+msgstr ""
+
+#: includes/class-admin.php:943
+msgid "Reconnect / Rotate key"
+msgstr ""
+
+#: includes/class-admin.php:950
+#: includes/class-admin.php:955
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-admin.php:952
+msgid "Remove this site's SearchChamp credentials from WordPress and revoke the connection on SearchChamp. Fixes, scoring, and tracking stop until you reconnect with a Site Key."
+msgstr ""
+
+#: includes/class-admin.php:971
+#: includes/class-admin.php:1004
+#: includes/class-admin.php:1099
+#: includes/class-admin.php:1302
+#: includes/class-admin.php:1317
+#: includes/class-admin.php:1338
+#: includes/class-fix-history.php:484
+#: includes/class-readiness.php:1772
+#: includes/class-readiness.php:1780
+#: includes/class-readiness.php:1789
+#: includes/class-readiness.php:1823
+#: includes/class-readiness.php:1874
+#: includes/class-rollback.php:343
+msgid "Insufficient permissions."
+msgstr ""
+
+#: includes/class-admin.php:978
+msgid "No Site Key provided."
+msgstr ""
+
+#: includes/class-admin.php:1009
+msgid "No webhook secret found. Please save settings to re-generate."
+msgstr ""
+
+#: includes/class-admin.php:1105
+msgid "Add a Site Key and save before reconnecting."
+msgstr ""
+
+#: includes/class-admin.php:1112
+msgid "Reconnect failed. Check your Site Key and URL."
+msgstr ""
+
+#: includes/class-admin.php:1373
+msgid "SearchChamp SEO lost authorization (HTTP 401)."
+msgstr ""
+
+#: includes/class-admin.php:1374
+msgid "Your Site Key may have been revoked or rotated. Reconnect to restore fixes, scoring, and crawler tracking."
+msgstr ""
+
+#: includes/class-admin.php:1378
+#: includes/class-ai-visibility.php:497
+#: includes/class-dashboard-widget.php:238
+#: includes/class-page-issues.php:154
+msgid "Open settings"
+msgstr ""
+
+#: includes/class-admin.php:1379
+msgid "Open SearchChamp Dashboard"
+msgstr ""
+
+#: includes/class-admin.php:1380
+msgid "Dismiss"
+msgstr ""
+
+#. translators: %s: settings page link
+#: includes/class-admin.php:1407
+#, php-format
+msgid "SearchChamp SEO is not connected. %s to add your Site Key."
+msgstr ""
+
+#: includes/class-admin.php:1411
+#: includes/class-dashboard-widget.php:40
+msgid "Go to settings"
+msgstr ""
+
+#: includes/class-ai-visibility.php:99
+#: includes/class-ai-visibility.php:100
+#: includes/class-ai-visibility.php:462
+#: includes/class-dashboard-widget.php:165
+msgid "AI Visibility"
+msgstr ""
+
+#: includes/class-ai-visibility.php:468
+msgid "Connect this site to see AI visibility"
+msgstr ""
+
+#. translators: %s: link to settings page
+#: includes/class-ai-visibility.php:474
+#, php-format
+msgid "Add your Site Key in %s to track how ChatGPT, Gemini, Perplexity, Google AI Mode, and Google AI Overviews mention and cite this site."
+msgstr ""
+
+#: includes/class-ai-visibility.php:476
+#: includes/class-readiness.php:1994
+msgid "SearchChamp SEO settings"
+msgstr ""
+
+#: includes/class-ai-visibility.php:493
+msgid "AI Visibility is temporarily unavailable."
+msgstr ""
+
+#: includes/class-ai-visibility.php:494
+msgid "We could not reach SearchChamp and have no recent data cached for this site. Check your connection on the settings page and try again."
+msgstr ""
+
+#: includes/class-ai-visibility.php:498
+msgid "Retry"
+msgstr ""
+
+#: includes/class-ai-visibility.php:509
+#: includes/class-dashboard-widget.php:179
+#: includes/class-readiness.php:2105
+msgid "Showing cached data (offline)"
+msgstr ""
+
+#: includes/class-ai-visibility.php:514
+msgid "Time window"
+msgstr ""
+
+#. translators: %s: rolling window like 7d/30d/90d.
+#: includes/class-ai-visibility.php:520
+#, php-format
+msgid "Last %s"
+msgstr ""
+
+#: includes/class-ai-visibility.php:525
+#: includes/class-dashboard-widget.php:293
+#: includes/class-page-issues.php:172
+msgid "Refresh"
+msgstr ""
+
+#: includes/class-ai-visibility.php:526
+msgid "Open in SearchChamp &rarr;"
+msgstr ""
+
+#: includes/class-ai-visibility.php:533
+msgid "No data yet"
+msgstr ""
+
+#: includes/class-ai-visibility.php:534
+msgid "No AI-visibility results yet"
+msgstr ""
+
+#: includes/class-ai-visibility.php:536
+msgid "SearchChamp has not recorded any AI-engine results for this site in the selected window. Once tracking runs, per-engine mentions and citations will appear here."
+msgstr ""
+
+#: includes/class-ai-visibility.php:551
+#: includes/class-readiness.php:157
+#: includes/class-readiness.php:158
+#: includes/class-readiness.php:1982
+msgid "AI Search Readiness"
+msgstr ""
+
+#. translators: %d: readiness score out of 100.
+#: includes/class-ai-visibility.php:560
+#, php-format
+msgid "%d / 100 — llms.txt, Markdown twins, AI-robots policy, crawler beacon."
+msgstr ""
+
+#: includes/class-ai-visibility.php:572
+#: includes/class-readiness.php:1761
+msgid "Open AI Search Readiness"
+msgstr ""
+
+#: includes/class-ai-visibility.php:578
+msgid "Engines"
+msgstr ""
+
+#: includes/class-ai-visibility.php:583
+#: includes/class-readiness.php:2429
+msgid "Engine"
+msgstr ""
+
+#: includes/class-ai-visibility.php:584
+#: includes/class-atlio-manages.php:304
+#: includes/class-fix-history.php:1089
+#: includes/class-fix-history.php:1126
+#: includes/class-meta-editor.php:415
+#: includes/class-readiness.php:2029
+#: includes/class-readiness.php:2235
+msgid "Status"
+msgstr ""
+
+#: includes/class-ai-visibility.php:585
+msgid "Mentions"
+msgstr ""
+
+#: includes/class-ai-visibility.php:586
+msgid "Results"
+msgstr ""
+
+#: includes/class-ai-visibility.php:587
+msgid "Mention rate"
+msgstr ""
+
+#: includes/class-ai-visibility.php:588
+#: includes/class-ai-visibility.php:624
+#: includes/class-readiness.php:2131
+msgid "Last seen"
+msgstr ""
+
+#: includes/class-ai-visibility.php:606
+msgid "AI crawler activity"
+msgstr ""
+
+#. translators: %d: number of AI-bot visits.
+#: includes/class-ai-visibility.php:611
+#, php-format
+msgid "%d AI-bot visit in this window."
+msgid_plural "%d AI-bot visits in this window."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ai-visibility.php:622
+#: includes/class-ai-visibility.php:646
+#: includes/class-readiness.php:2129
+msgid "Bot"
+msgstr ""
+
+#: includes/class-ai-visibility.php:623
+#: includes/class-readiness.php:2130
+msgid "Visits"
+msgstr ""
+
+#: includes/class-ai-visibility.php:641
+msgid "Recent crawls"
+msgstr ""
+
+#: includes/class-ai-visibility.php:647
+msgid "Path"
+msgstr ""
+
+#: includes/class-ai-visibility.php:648
+#: includes/class-security-center.php:276
+msgid "When"
+msgstr ""
+
+#: includes/class-ai-visibility.php:679
+#: includes/class-dashboard-widget.php:196
+msgid "Cited"
+msgstr ""
+
+#: includes/class-ai-visibility.php:680
+#: includes/class-dashboard-widget.php:197
+msgid "Mentioned"
+msgstr ""
+
+#: includes/class-ai-visibility.php:681
+#: includes/class-dashboard-widget.php:198
+msgid "Tracked"
+msgstr ""
+
+#: includes/class-ai-visibility.php:682
+#: includes/class-dashboard-widget.php:199
+msgid "Not tracked"
+msgstr ""
+
+#: includes/class-atlio-manages.php:43
+#: includes/class-atlio-manages.php:44
+msgid "What SearchChamp Manages"
+msgstr ""
+
+#: includes/class-atlio-manages.php:183
+msgid "What SearchChamp Manages Here"
+msgstr ""
+
+#: includes/class-atlio-manages.php:185
+msgid "Everything the SearchChamp platform does to this site, in one place. All of it is plain WordPress data you own forever — you can undo any change at any time, even after you disconnect."
+msgstr ""
+
+#: includes/class-atlio-manages.php:190
+msgid "AI-robots policy & entity links"
+msgstr ""
+
+#: includes/class-atlio-manages.php:194
+msgid "No AI-robots policy is active."
+msgstr ""
+
+#: includes/class-atlio-manages.php:210
+#: includes/class-readiness.php:792
+#: includes/class-readiness.php:795
+#: includes/class-readiness.php:797
+#: includes/class-readiness.php:2285
+msgid "llms.txt"
+msgstr ""
+
+#. translators: 1: bytes, 2: last push time
+#: includes/class-atlio-manages.php:216
+#, php-format
+msgid "Served: %1$d bytes, last updated %2$s."
+msgstr ""
+
+#: includes/class-atlio-manages.php:218
+#: includes/class-readiness.php:2295
+#: includes/class-seo-meta.php:109
+msgid "unknown"
+msgstr ""
+
+#: includes/class-atlio-manages.php:222
+msgid "No llms.txt is currently served."
+msgstr ""
+
+#: includes/class-atlio-manages.php:229
+msgid "IndexNow submissions"
+msgstr ""
+
+#. translators: 1: success, 2: retrying, 3: failed
+#: includes/class-atlio-manages.php:235
+#, php-format
+msgid "%1$d succeeded, %2$d retrying, %3$d failed."
+msgstr ""
+
+#: includes/class-atlio-manages.php:246
+msgid "Markdown twins & AI-crawler tracking"
+msgstr ""
+
+#. translators: 1: markdown status, 2: crawler status
+#: includes/class-atlio-manages.php:251
+#, php-format
+msgid "Markdown twins: %1$s. AI-crawler tracking: %2$s."
+msgstr ""
+
+#: includes/class-atlio-manages.php:256
+msgid "Manage in AI Search Readiness"
+msgstr ""
+
+#: includes/class-atlio-manages.php:262
+msgid "Security anomalies"
+msgstr ""
+
+#. translators: %d: alert count
+#: includes/class-atlio-manages.php:278
+#, php-format
+msgid "%d anomaly detected."
+msgid_plural "%d anomalies detected."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-atlio-manages.php:288
+msgid "Open Security & Trust"
+msgstr ""
+
+#: includes/class-atlio-manages.php:294
+msgid "Applied fixes"
+msgstr ""
+
+#: includes/class-atlio-manages.php:296
+msgid "SearchChamp has not applied any fixes to this site yet."
+msgstr ""
+
+#: includes/class-atlio-manages.php:301
+msgid "Page"
+msgstr ""
+
+#: includes/class-atlio-manages.php:302
+#: includes/class-fix-history.php:1128
+msgid "Change"
+msgstr ""
+
+#: includes/class-atlio-manages.php:303
+msgid "Value applied"
+msgstr ""
+
+#: includes/class-atlio-manages.php:319
+msgid "See full Fix History and undo any change"
+msgstr ""
+
+#. translators: %s: link to settings page
+#: includes/class-dashboard-widget.php:38
+#, php-format
+msgid "Connect SearchChamp SEO to see your site scores. %s"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:113
+msgid "This site"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:170
+msgid "AI visibility is temporarily unavailable."
+msgstr ""
+
+#: includes/class-dashboard-widget.php:172
+msgid "Check connection"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:184
+msgid "No AI-engine results yet for this site."
+msgstr ""
+
+#. translators: %d: number of AI-bot visits.
+#: includes/class-dashboard-widget.php:215
+#, php-format
+msgid "%d AI-bot crawl in this window"
+msgid_plural "%d AI-bot crawls in this window"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dashboard-widget.php:221
+msgid "View AI Visibility &rarr;"
+msgstr ""
+
+#. translators: %s: link to settings page
+#: includes/class-dashboard-widget.php:236
+#, php-format
+msgid "Choose the SearchChamp SEO project for this site to see its health score. %s"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:253
+msgid "No projects found. Create one in your SearchChamp SEO dashboard."
+msgstr ""
+
+#: includes/class-dashboard-widget.php:260
+msgid "Health"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:286
+msgid "Open SearchChamp SEO Dashboard &rarr;"
+msgstr ""
+
+#: includes/class-fix-history.php:205
+#: includes/class-rollback.php:281
+msgid "Missing history id."
+msgstr ""
+
+#: includes/class-fix-history.php:212
+msgid "That fix could not be found."
+msgstr ""
+
+#: includes/class-fix-history.php:216
+msgid "Only applied fixes can be undone."
+msgstr ""
+
+#: includes/class-fix-history.php:269
+msgid "This kind of fix cannot be undone here."
+msgstr ""
+
+#: includes/class-fix-history.php:274
+msgid "This fix was recorded before SearchChamp captured the previous value, so it cannot be safely undone here."
+msgstr ""
+
+#: includes/class-fix-history.php:288
+#: includes/class-fix-history.php:373
+#: includes/class-link-inserter.php:1442
+msgid "The page to restore no longer exists on this site."
+msgstr ""
+
+#: includes/class-fix-history.php:301
+msgid "This page changed since SearchChamp applied the fix, so undoing would overwrite the newer value."
+msgstr ""
+
+#: includes/class-fix-history.php:361
+msgid "Schema rendering is unavailable on this site."
+msgstr ""
+
+#: includes/class-fix-history.php:383
+msgid "This schema write has no snapshot to restore."
+msgstr ""
+
+#: includes/class-fix-history.php:632
+#: includes/class-fix-history.php:1092
+msgid "Applied"
+msgstr ""
+
+#: includes/class-fix-history.php:634
+#: includes/class-fix-history.php:1093
+msgid "Failed"
+msgstr ""
+
+#: includes/class-fix-history.php:636
+#: includes/class-fix-history.php:1094
+msgid "Unsupported"
+msgstr ""
+
+#: includes/class-fix-history.php:638
+#: includes/class-fix-history.php:1095
+msgid "Reverted"
+msgstr ""
+
+#: includes/class-fix-history.php:751
+msgid "Undo this change? SearchChamp restores the previous version of this page. You can re-apply anytime — nothing is lost."
+msgstr ""
+
+#: includes/class-fix-history.php:752
+msgid "Undoing…"
+msgstr ""
+
+#: includes/class-fix-history.php:753
+msgid "Reverted ✓"
+msgstr ""
+
+#: includes/class-fix-history.php:754
+msgid "Undo failed"
+msgstr ""
+
+#: includes/class-fix-history.php:756
+msgid "Restored:"
+msgstr ""
+
+#: includes/class-fix-history.php:870
+#: includes/class-fix-history.php:1130
+msgid "Undo"
+msgstr ""
+
+#: includes/class-fix-history.php:1014
+msgid "You are not allowed to export fix history."
+msgstr ""
+
+#: includes/class-fix-history.php:1081
+msgid "Export CSV"
+msgstr ""
+
+#: includes/class-fix-history.php:1087
+msgid "Search fixes"
+msgstr ""
+
+#: includes/class-fix-history.php:1088
+msgid "Search URL, issue, value…"
+msgstr ""
+
+#: includes/class-fix-history.php:1091
+msgid "All statuses"
+msgstr ""
+
+#: includes/class-fix-history.php:1097
+#: includes/class-meta-editor.php:387
+msgid "Filter"
+msgstr ""
+
+#: includes/class-fix-history.php:1099
+msgid "Clear"
+msgstr ""
+
+#: includes/class-fix-history.php:1106
+msgid "No fixes match your filters"
+msgstr ""
+
+#: includes/class-fix-history.php:1107
+msgid "Try a different status or search term, or clear the filters to see every recorded fix."
+msgstr ""
+
+#: includes/class-fix-history.php:1109
+msgid "No fixes have been applied yet"
+msgstr ""
+
+#: includes/class-fix-history.php:1110
+msgid "When SearchChamp pushes an SEO fix to this site — a corrected meta title, an added alt text, a canonical tag — it is recorded here with the exact value that was applied, so you always have an audit trail."
+msgstr ""
+
+#: includes/class-fix-history.php:1112
+msgid "Open SearchChamp SEO settings"
+msgstr ""
+
+#: includes/class-fix-history.php:1123
+msgid "Received"
+msgstr ""
+
+#: includes/class-fix-history.php:1124
+msgid "Page URL"
+msgstr ""
+
+#: includes/class-fix-history.php:1125
+msgid "Issue Type"
+msgstr ""
+
+#: includes/class-fix-history.php:1127
+msgid "Value Applied"
+msgstr ""
+
+#: includes/class-fix-history.php:1129
+msgid "Reason"
+msgstr ""
+
+#. translators: %s: number of items
+#: includes/class-fix-history.php:1170
+#, php-format
+msgid "%s items"
+msgstr ""
+
+#: includes/class-fix-history.php:1177
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: current page number, 2: total pages
+#: includes/class-fix-history.php:1184
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+#: includes/class-fix-history.php:1192
+msgid "Next"
+msgstr ""
+
+#: includes/class-link-inserter.php:1535
+msgid "SearchChamp has no saved copy of this page from before the change, so it cannot be restored here."
+msgstr ""
+
+#: includes/class-link-inserter.php:1546
+msgid "This page changed since SearchChamp added the link, so undoing would overwrite the newer version."
+msgstr ""
+
+#: includes/class-link-inserter.php:1554
+msgid "The previous version could not be saved back to this page."
+msgstr ""
+
+#: includes/class-meta-editor.php:106
+#: includes/class-meta-editor.php:534
+msgid "Save"
+msgstr ""
+
+#: includes/class-meta-editor.php:107
+msgid "Saved"
+msgstr ""
+
+#: includes/class-meta-editor.php:108
+#: includes/class-seo-meta.php:103
+msgid "Saving…"
+msgstr ""
+
+#: includes/class-meta-editor.php:109
+#: includes/class-readiness.php:236
+#: includes/class-seo-meta.php:106
+#: assets/js/gutenberg-sidebar.js:389
+msgid "Generating…"
+msgstr ""
+
+#: includes/class-meta-editor.php:110
+#: includes/class-meta-editor.php:146
+#: includes/class-posts-list.php:152
+msgid "Complete"
+msgstr ""
+
+#: includes/class-meta-editor.php:111
+#: includes/class-meta-editor.php:147
+#: includes/class-posts-list.php:153
+#: includes/class-readiness.php:2562
+msgid "Partial"
+msgstr ""
+
+#: includes/class-meta-editor.php:112
+#: includes/class-meta-editor.php:148
+#: includes/class-posts-list.php:154
+msgid "Missing"
+msgstr ""
+
+#: includes/class-meta-editor.php:113
+msgid "Error"
+msgstr ""
+
+#: includes/class-meta-editor.php:114
+msgid "Gen. failed"
+msgstr ""
+
+#: includes/class-meta-editor.php:115
+#: includes/class-meta-editor.php:396
+msgid "Generate Selected"
+msgstr ""
+
+#: includes/class-meta-editor.php:116
+#: includes/class-meta-editor.php:541
+#: includes/class-seo-meta.php:165
+#: includes/class-seo-meta.php:181
+#: includes/class-seo-meta.php:208
+msgid "AI"
+msgstr ""
+
+#: includes/class-meta-editor.php:259
+#: includes/class-meta-editor.php:346
+msgid "Bulk Meta Editor"
+msgstr ""
+
+#: includes/class-meta-editor.php:260
+msgid "Bulk Meta"
+msgstr ""
+
+#: includes/class-meta-editor.php:347
+msgid "Edit SEO meta for your posts and pages. Edit a row, then click Save on that row to store your changes."
+msgstr ""
+
+#. translators: %s: link to settings
+#: includes/class-meta-editor.php:359
+#, php-format
+msgid "No API key configured — AI generation unavailable. %s"
+msgstr ""
+
+#: includes/class-meta-editor.php:360
+msgid "Add API key"
+msgstr ""
+
+#: includes/class-meta-editor.php:367
+msgid "All"
+msgstr ""
+
+#: includes/class-meta-editor.php:368
+msgid "Missing meta"
+msgstr ""
+
+#: includes/class-meta-editor.php:374
+msgid "Search posts"
+msgstr ""
+
+#: includes/class-meta-editor.php:375
+msgid "Search posts…"
+msgstr ""
+
+#: includes/class-meta-editor.php:376
+msgid "Post type"
+msgstr ""
+
+#: includes/class-meta-editor.php:378
+msgid "All types"
+msgstr ""
+
+#: includes/class-meta-editor.php:385
+msgid "Include drafts & private"
+msgstr ""
+
+#: includes/class-meta-editor.php:393
+msgid "Generate All AI"
+msgstr ""
+
+#: includes/class-meta-editor.php:408
+msgid "Select all"
+msgstr ""
+
+#: includes/class-meta-editor.php:411
+msgid "Post"
+msgstr ""
+
+#: includes/class-meta-editor.php:412
+msgid "Keyword"
+msgstr ""
+
+#: includes/class-meta-editor.php:413
+#: includes/class-seo-meta.php:180
+#: assets/js/gutenberg-sidebar.js:314
+msgid "Meta Title"
+msgstr ""
+
+#: includes/class-meta-editor.php:414
+#: includes/class-seo-meta.php:207
+#: assets/js/gutenberg-sidebar.js:349
+msgid "Meta Description"
+msgstr ""
+
+#: includes/class-meta-editor.php:417
+msgid "Actions"
+msgstr ""
+
+#: includes/class-meta-editor.php:478
+msgid "focus keyword"
+msgstr ""
+
+#: includes/class-meta-editor.php:482
+#: assets/js/gutenberg-sidebar.js:307
+msgid "Generate keyword with AI"
+msgstr ""
+
+#: includes/class-meta-editor.php:493
+msgid "50-60 chars"
+msgstr ""
+
+#: includes/class-meta-editor.php:500
+#: assets/js/gutenberg-sidebar.js:342
+msgid "Generate meta title with AI"
+msgstr ""
+
+#: includes/class-meta-editor.php:510
+msgid "150-160 chars"
+msgstr ""
+
+#: includes/class-meta-editor.php:517
+#: assets/js/gutenberg-sidebar.js:377
+msgid "Generate meta description with AI"
+msgstr ""
+
+#: includes/class-meta-editor.php:524
+msgid "Preview"
+msgstr ""
+
+#: includes/class-meta-editor.php:532
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-meta-editor.php:540
+msgid "Generate all empty fields with AI"
+msgstr ""
+
+#: includes/class-meta-editor.php:570
+msgid "No posts found."
+msgstr ""
+
+#: includes/class-page-issues.php:44
+msgid "SearchChamp SEO — Page Issues"
+msgstr ""
+
+#: includes/class-page-issues.php:112
+#: includes/class-page-issues.php:161
+msgid "Loading audit issues…"
+msgstr ""
+
+#: includes/class-page-issues.php:113
+msgid "No issues found for this page. ✓"
+msgstr ""
+
+#: includes/class-page-issues.php:114
+msgid "No audit yet for this site. Run a Site Audit in SearchChamp SEO, then refresh."
+msgstr ""
+
+#: includes/class-page-issues.php:115
+msgid "Could not load issues."
+msgstr ""
+
+#: includes/class-page-issues.php:116
+msgid "issue(s) found for this page"
+msgstr ""
+
+#: includes/class-page-issues.php:117
+msgid "AI-fixable"
+msgstr ""
+
+#: includes/class-page-issues.php:118
+msgid "Generating + applying meta…"
+msgstr ""
+
+#. translators: %s: the SEO plugin the meta was written to, e.g. Yoast SEO.
+#: includes/class-page-issues.php:123
+#, php-format
+msgid "✓ Meta generated + applied to %s. Re-run the audit to refresh this list."
+msgstr ""
+
+#: includes/class-page-issues.php:124
+msgid "✓ Meta generated + applied. Re-run the audit to refresh this list."
+msgstr ""
+
+#: includes/class-page-issues.php:125
+msgid "AI fix failed"
+msgstr ""
+
+#: includes/class-page-issues.php:126
+msgid "Re-run the audit for this page? This re-crawls just this page, uses audit credits + 1 page of your monthly quota, and takes ~1–2 minutes."
+msgstr ""
+
+#: includes/class-page-issues.php:127
+msgid "Audit queued — crawling this page… (~1–2 min)"
+msgstr ""
+
+#: includes/class-page-issues.php:128
+msgid "Audit running…"
+msgstr ""
+
+#: includes/class-page-issues.php:129
+msgid "✓ Audit complete — refreshing issues."
+msgstr ""
+
+#: includes/class-page-issues.php:130
+msgid "Audit did not complete. Please try again shortly."
+msgstr ""
+
+#: includes/class-page-issues.php:131
+msgid "Still running — check back in a minute and hit Refresh."
+msgstr ""
+
+#: includes/class-page-issues.php:132
+msgid "Setting share image…"
+msgstr ""
+
+#: includes/class-page-issues.php:133
+msgid "✓ Share image (og:image) set from this page's Featured Image. Re-run the audit to refresh this list."
+msgstr ""
+
+#: includes/class-page-issues.php:134
+msgid "No image to use. Set a Featured Image on this page (or a default share image in SearchChamp SEO settings), then try again."
+msgstr ""
+
+#: includes/class-page-issues.php:135
+msgid "Could not set the share image."
+msgstr ""
+
+#. translators: %s: settings page link
+#: includes/class-page-issues.php:153
+#, php-format
+msgid "Connect this site to SearchChamp SEO to see audit issues for this page. %s"
+msgstr ""
+
+#: includes/class-page-issues.php:159
+msgid "Publish this page to fetch its audit issues. SearchChamp audits live URLs."
+msgstr ""
+
+#: includes/class-page-issues.php:164
+msgid "AI Fix meta issues"
+msgstr ""
+
+#: includes/class-page-issues.php:166
+msgid "Re-crawls just this page and refreshes its issues. Uses audit credits + 1 page of your monthly quota."
+msgstr ""
+
+#: includes/class-page-issues.php:167
+msgid "Re-run audit for this page"
+msgstr ""
+
+#: includes/class-page-issues.php:170
+msgid "Set OG image"
+msgstr ""
+
+#: includes/class-posts-list.php:185
+msgid "Fix with SearchChamp"
+msgstr ""
+
+#: includes/class-posts-list.php:200
+msgid "Generate SEO meta with SearchChamp"
+msgstr ""
+
+#. translators: %d: number of posts updated
+#: includes/class-posts-list.php:423
+#, php-format
+msgid "SearchChamp generated SEO meta for %d post."
+msgid_plural "SearchChamp generated SEO meta for %d posts."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of posts skipped
+#: includes/class-posts-list.php:429
+#, php-format
+msgid "%d was skipped."
+msgid_plural "%d were skipped."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of posts left unprocessed, 2: per-request batch cap
+#: includes/class-posts-list.php:436
+#, php-format
+msgid "%1$d post was left unprocessed (SearchChamp generates SEO meta for at most %2$d posts per run to control credit usage) — select fewer and run again."
+msgid_plural "%1$d posts were left unprocessed (SearchChamp generates SEO meta for at most %2$d posts per run to control credit usage) — select fewer and run again."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-readiness.php:235
+msgid "Running self-test…"
+msgstr ""
+
+#: includes/class-readiness.php:237
+msgid "Publishing llms.txt…"
+msgstr ""
+
+#: includes/class-readiness.php:238
+msgid "Published ✓"
+msgstr ""
+
+#: includes/class-readiness.php:239
+msgid "Pass"
+msgstr ""
+
+#: includes/class-readiness.php:240
+msgid "Fail"
+msgstr ""
+
+#: includes/class-readiness.php:241
+msgid "Served from cache"
+msgstr ""
+
+#: includes/class-readiness.php:792
+msgid "No llms.txt is served at the site root."
+msgstr ""
+
+#: includes/class-readiness.php:792
+msgid "Generate and publish an llms.txt so AI engines get a curated map of this site."
+msgstr ""
+
+#: includes/class-readiness.php:795
+msgid "Served, but it has not been updated in over a week."
+msgstr ""
+
+#: includes/class-readiness.php:795
+msgid "Re-publish llms.txt so it reflects your current pages."
+msgstr ""
+
+#: includes/class-readiness.php:797
+msgid "Served and up to date."
+msgstr ""
+
+#: includes/class-readiness.php:807
+msgid "Markdown twins"
+msgstr ""
+
+#: includes/class-readiness.php:809
+msgid "Off — no .md mirror is served."
+msgstr ""
+
+#: includes/class-readiness.php:809
+msgid "Turn on Markdown Twins so AI crawlers can read clean Markdown instead of parsing your HTML."
+msgstr ""
+
+#: includes/class-readiness.php:818
+msgid "On. No eligible pages published yet."
+msgstr ""
+
+#. translators: 1: covered page count, 2: total eligible pages.
+#: includes/class-readiness.php:824
+#, php-format
+msgid "On. %1$d of %2$d eligible pages have a Markdown twin."
+msgstr ""
+
+#: includes/class-readiness.php:830
+msgid "Some published pages have no Markdown twin — check the exposed post types below."
+msgstr ""
+
+#: includes/class-readiness.php:842
+#: includes/class-readiness.php:1120
+#: includes/class-readiness.php:1123
+#: includes/class-readiness.php:1126
+#: includes/class-readiness.php:1145
+#: includes/class-readiness.php:1147
+#: includes/class-readiness.php:2254
+msgid "AI-robots policy"
+msgstr ""
+
+#: includes/class-readiness.php:847
+msgid "Inert — a physical robots.txt at the site root means WordPress never serves robots.txt."
+msgstr ""
+
+#: includes/class-readiness.php:847
+msgid "Remove the physical robots.txt file (or merge the SearchChamp block into it by hand) so the AI-access rules take effect."
+msgstr ""
+
+#: includes/class-readiness.php:875
+msgid "No AI-access policy is set — the default WordPress robots.txt applies."
+msgstr ""
+
+#: includes/class-readiness.php:875
+msgid "Choose which AI engines may crawl this site using the per-engine controls below."
+msgstr ""
+
+#: includes/class-readiness.php:886
+msgid "A policy is in force, but no AI engine is explicitly allowed."
+msgstr ""
+
+#: includes/class-readiness.php:886
+msgid "Allow at least one AI engine if you want this site to appear in AI answers."
+msgstr ""
+
+#: includes/class-readiness.php:893
+msgid "A policy is set but at least one rule did not render into robots.txt."
+msgstr ""
+
+#: includes/class-readiness.php:893
+msgid "One or more bot rules were rejected as malformed — re-push the policy from SearchChamp."
+msgstr ""
+
+#. translators: %d: number of allowed AI crawlers.
+#: includes/class-readiness.php:904
+#, php-format
+msgid "Active — %d AI crawler rule(s) allowed and rendering into robots.txt."
+msgstr ""
+
+#: includes/class-readiness.php:918
+#: includes/class-readiness.php:1064
+#: includes/class-readiness.php:1067
+#: includes/class-readiness.php:1070
+#: includes/class-readiness.php:1073
+#: includes/class-readiness.php:1075
+msgid "AI-crawler beacon"
+msgstr ""
+
+#: includes/class-readiness.php:921
+#: includes/class-readiness.php:2095
+msgid "Off — AI-bot visits are not being reported."
+msgstr ""
+
+#: includes/class-readiness.php:921
+msgid "Turn on AI Crawler Tracking to see which AI engines actually fetch your pages."
+msgstr ""
+
+#: includes/class-readiness.php:924
+msgid "Enabled but not provisioned."
+msgstr ""
+
+#: includes/class-readiness.php:924
+msgid "Save the settings page with a valid Site Key to provision crawler reporting."
+msgstr ""
+
+#. translators: %d: number of AI-bot visits.
+#: includes/class-readiness.php:931
+#, php-format
+msgid "Active — %d AI-bot visit(s) recorded."
+msgstr ""
+
+#: includes/class-readiness.php:940
+msgid "Active locally. Visit counts are unavailable right now."
+msgstr ""
+
+#: includes/class-readiness.php:941
+msgid "Active, but no AI-bot visits recorded yet."
+msgstr ""
+
+#: includes/class-readiness.php:943
+msgid "No AI-bot visits yet. A full-page cache or CDN can also hide them — run the self-test above."
+msgstr ""
+
+#: includes/class-readiness.php:954
+msgid "Twin discoverability"
+msgstr ""
+
+#: includes/class-readiness.php:957
+msgid "Markdown twins are off, so there is nothing to discover."
+msgstr ""
+
+#: includes/class-readiness.php:957
+msgid "Turn on Markdown Twins first."
+msgstr ""
+
+#: includes/class-readiness.php:960
+msgid "llms.txt links to the Markdown twins."
+msgstr ""
+
+#: includes/class-readiness.php:962
+msgid "Twins are served but llms.txt does not reference them."
+msgstr ""
+
+#: includes/class-readiness.php:962
+msgid "Re-publish llms.txt to include a Markdown link for every page."
+msgstr ""
+
+#: includes/class-readiness.php:1064
+msgid "AI Crawler Tracking is off — no beacon will fire."
+msgstr ""
+
+#: includes/class-readiness.php:1067
+#: includes/class-readiness.php:2093
+msgid "Enabled but not provisioned — save settings with a valid Site Key."
+msgstr ""
+
+#: includes/class-readiness.php:1070
+msgid "Could not self-fetch the homepage as an AI bot."
+msgstr ""
+
+#: includes/class-readiness.php:1073
+msgid "The self-fetch was served from a full-page cache / CDN — WordPress never ran, so the beacon cannot fire for cached bot hits."
+msgstr ""
+
+#: includes/class-readiness.php:1075
+msgid "The site ran PHP for an AI-bot request — the beacon path is live."
+msgstr ""
+
+#: includes/class-readiness.php:1092
+#: includes/class-readiness.php:1095
+#: includes/class-readiness.php:1100
+#: includes/class-readiness.php:1102
+msgid "Markdown twin"
+msgstr ""
+
+#: includes/class-readiness.php:1092
+msgid "Markdown Twins is off — no .md mirror is served."
+msgstr ""
+
+#: includes/class-readiness.php:1095
+msgid "The Markdown-twin route did not resolve (no 200)."
+msgstr ""
+
+#: includes/class-readiness.php:1100
+msgid "A page resolved but did not look like an SearchChamp twin (missing markdown content-type / noindex header)."
+msgstr ""
+
+#: includes/class-readiness.php:1102
+msgid "The Markdown-twin route resolves and serves a machine-readable mirror."
+msgstr ""
+
+#: includes/class-readiness.php:1120
+msgid "A physical robots.txt exists at the site root — WordPress never serves robots.txt, so SearchChamp rules are inert."
+msgstr ""
+
+#: includes/class-readiness.php:1123
+msgid "Could not fetch robots.txt."
+msgstr ""
+
+#: includes/class-readiness.php:1126
+msgid "No AI-robots policy configured — the default WordPress robots.txt is in effect."
+msgstr ""
+
+#: includes/class-readiness.php:1139
+msgid "The SearchChamp AI block is not present in the served robots.txt."
+msgstr ""
+
+#. translators: %s: comma-separated bot tokens.
+#: includes/class-readiness.php:1142
+#, php-format
+msgid "Robots.txt is served but missing rules for: %s."
+msgstr ""
+
+#: includes/class-readiness.php:1147
+msgid "The served robots.txt reflects the pushed AI-access policy."
+msgstr ""
+
+#: includes/class-readiness.php:1161
+#: includes/class-readiness.php:1164
+#: includes/class-readiness.php:1166
+msgid "llms.txt served"
+msgstr ""
+
+#: includes/class-readiness.php:1161
+msgid "No llms.txt is served (no 200 at /llms.txt). Generate and publish one below."
+msgstr ""
+
+#: includes/class-readiness.php:1164
+msgid "llms.txt is reachable but empty."
+msgstr ""
+
+#: includes/class-readiness.php:1166
+msgid "llms.txt is served at the site root."
+msgstr ""
+
+#: includes/class-readiness.php:1597
+msgid "Failed to initialise WP_Filesystem."
+msgstr ""
+
+#: includes/class-readiness.php:1603
+msgid "llms.txt is not writable."
+msgstr ""
+
+#: includes/class-readiness.php:1606
+msgid "WordPress root is not writable."
+msgstr ""
+
+#: includes/class-readiness.php:1611
+msgid "Could not write llms.txt."
+msgstr ""
+
+#: includes/class-readiness.php:1757
+msgid "Make this site AI-search ready."
+msgstr ""
+
+#: includes/class-readiness.php:1758
+msgid "SearchChamp can serve Markdown twins, an llms.txt, an AI-robots policy, and track AI crawlers — they are off by default."
+msgstr ""
+
+#: includes/class-readiness.php:1984
+msgid "Everything that makes this site legible to AI search — Markdown twins, llms.txt, an AI-robots policy, and AI-crawler tracking — in one place. Turn each on, see exactly what is active, and run a one-click self-test."
+msgstr ""
+
+#. translators: %s: settings link
+#: includes/class-readiness.php:1993
+#, php-format
+msgid "Connect this site in %s to provision AI-crawler tracking and unlock the GEO features."
+msgstr ""
+
+#: includes/class-readiness.php:2009
+msgid "AI Search Readiness score"
+msgstr ""
+
+#. translators: %d: readiness score out of 100.
+#. translators: %d: content score out of 100.
+#: includes/class-readiness.php:2018
+#: assets/js/gutenberg-sidebar.js:235
+#, js-format,php-format
+msgid "%d / 100"
+msgstr ""
+
+#: includes/class-readiness.php:2027
+msgid "Signal"
+msgstr ""
+
+#: includes/class-readiness.php:2028
+msgid "Points"
+msgstr ""
+
+#: includes/class-readiness.php:2044
+msgid "Next steps"
+msgstr ""
+
+#. translators: %d: points this step would recover.
+#: includes/class-readiness.php:2053
+#, php-format
+msgid "(+%d)"
+msgstr ""
+
+#: includes/class-readiness.php:2062
+msgid "Every readiness signal is satisfied. Nothing to do."
+msgstr ""
+
+#: includes/class-readiness.php:2065
+msgid "Scoring rubric: llms.txt 25, Markdown twins 25, AI-robots policy 20, AI-crawler beacon 20, twin discoverability 10."
+msgstr ""
+
+#: includes/class-readiness.php:2072
+msgid "One-click self-test"
+msgstr ""
+
+#: includes/class-readiness.php:2074
+msgid "Fetch this site as an AI bot and confirm each primitive end-to-end: the crawler beacon fires, a Markdown twin resolves, robots.txt allows the intended bots, and llms.txt is served. Also flags when a full-page cache / CDN serves the request (which hides bot hits)."
+msgstr ""
+
+#: includes/class-readiness.php:2075
+msgid "Run self-test"
+msgstr ""
+
+#: includes/class-readiness.php:2091
+msgid "Reporting AI-bot visits to SearchChamp. Note: full-page caches / CDNs can hide some hits — run the self-test to check."
+msgstr ""
+
+#: includes/class-readiness.php:2111
+msgid "Visit counts are unavailable right now — SearchChamp could not be reached and nothing is cached for this site. Everything else on this page is read from WordPress and is still accurate."
+msgstr ""
+
+#. translators: 1: visit count, 2: rolling window like 30d.
+#: includes/class-readiness.php:2118
+#, php-format
+msgid "%1$d AI-bot visit in the last %2$s."
+msgid_plural "%1$d AI-bot visits in the last %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: pages with a twin, 2: total eligible pages, 3: percentage.
+#: includes/class-readiness.php:2163
+#, php-format
+msgid "Coverage: %1$d of %2$d eligible pages have a Markdown twin (%3$d%%)."
+msgstr ""
+
+#: includes/class-readiness.php:2170
+msgid "No eligible pages are published yet."
+msgstr ""
+
+#: includes/class-readiness.php:2175
+msgid "The Markdown converter library (Composer vendor/) is missing, so every twin is being served as flattened plain text instead of structured Markdown. Run \"composer install --no-dev\" and redeploy."
+msgstr ""
+
+#: includes/class-readiness.php:2182
+msgid "Route prefix"
+msgstr ""
+
+#: includes/class-readiness.php:2185
+msgid "The URL prefix twins are served under. Changing it re-flushes the rewrite rules automatically."
+msgstr ""
+
+#: includes/class-readiness.php:2189
+msgid "Exposed post types"
+msgstr ""
+
+#: includes/class-readiness.php:2200
+msgid "Which content types get a Markdown twin. Defaults to posts and pages."
+msgstr ""
+
+#: includes/class-readiness.php:2204
+msgid "Save twin settings"
+msgstr ""
+
+#: includes/class-readiness.php:2217
+msgid "Key file:"
+msgstr ""
+
+#. translators: 1: success count, 2: retrying count, 3: failed count
+#: includes/class-readiness.php:2223
+#, php-format
+msgid "Submission log: %1$d succeeded, %2$d retrying, %3$d failed."
+msgstr ""
+
+#: includes/class-readiness.php:2234
+msgid "URL"
+msgstr ""
+
+#: includes/class-readiness.php:2236
+msgid "Code"
+msgstr ""
+
+#: includes/class-readiness.php:2259
+msgid "A physical robots.txt file exists at the site root — WordPress never serves robots.txt, so any pushed AI-access rules are inert. Remove the physical file or merge the rules manually."
+msgstr ""
+
+#: includes/class-readiness.php:2262
+msgid "Active robots.txt block (pushed from SearchChamp):"
+msgstr ""
+
+#: includes/class-readiness.php:2265
+msgid "No AI-robots policy has been pushed from SearchChamp yet."
+msgstr ""
+
+#: includes/class-readiness.php:2270
+msgid "Entity links (schema sameAs):"
+msgstr ""
+
+#. translators: 1: byte size, 2: last push time, 3: source
+#: includes/class-readiness.php:2293
+#, php-format
+msgid "Currently served: %1$d bytes. Last updated %2$s (%3$s)."
+msgstr ""
+
+#: includes/class-readiness.php:2296
+msgid "generated here"
+msgstr ""
+
+#: includes/class-readiness.php:2296
+msgid "pushed from SearchChamp"
+msgstr ""
+
+#: includes/class-readiness.php:2300
+msgid "No llms.txt is served yet. Generate one from your published pages, preview it, then publish it to the site root."
+msgstr ""
+
+#: includes/class-readiness.php:2306
+msgid "SearchChamp manages this llms.txt. If you publish a local version, SearchChamp will detect the change when it re-checks the file (about 15 minutes after its last publish) and restore its own version. Generate and preview freely — but make lasting changes in SearchChamp."
+msgstr ""
+
+#: includes/class-readiness.php:2312
+msgid "This llms.txt has not been updated in over a week, so it may not list your newest pages. (Local freshness check — SearchChamp does not set a refresh schedule.)"
+msgstr ""
+
+#: includes/class-readiness.php:2316
+msgid "Generate & preview"
+msgstr ""
+
+#: includes/class-readiness.php:2317
+msgid "Publish llms.txt"
+msgstr ""
+
+#: includes/class-readiness.php:2320
+msgid "llms.txt preview"
+msgstr ""
+
+#: includes/class-readiness.php:2362
+msgid "Reported to SearchChamp"
+msgstr ""
+
+#: includes/class-readiness.php:2366
+msgid "The exact capability set this build advertises to SearchChamp. Read from the same source the signed capabilities route serves, so it cannot drift from what the platform is told."
+msgstr ""
+
+#: includes/class-readiness.php:2378
+msgid "Fix types this build can execute:"
+msgstr ""
+
+#: includes/class-readiness.php:2409
+msgid "AI engines"
+msgstr ""
+
+#: includes/class-readiness.php:2414
+msgid "SearchChamp manages this site’s AI-robots policy."
+msgstr ""
+
+#: includes/class-readiness.php:2415
+msgid "These controls are read-only here because the policy is set in SearchChamp and pushed to this site — a local change would be overwritten by the next push. Change it in SearchChamp instead."
+msgstr ""
+
+#: includes/class-readiness.php:2419
+msgid "Manage in SearchChamp &rarr;"
+msgstr ""
+
+#: includes/class-readiness.php:2430
+msgid "Crawlers"
+msgstr ""
+
+#: includes/class-readiness.php:2431
+msgid "Access"
+msgstr ""
+
+#: includes/class-readiness.php:2444
+msgid "No published crawler user-agent"
+msgstr ""
+
+#: includes/class-readiness.php:2452
+msgid "This engine publishes no crawler, so robots.txt cannot address it."
+msgstr ""
+
+#: includes/class-readiness.php:2464
+msgid "Not specified"
+msgstr ""
+
+#: includes/class-readiness.php:2465
+msgid "Allow"
+msgstr ""
+
+#: includes/class-readiness.php:2466
+msgid "Block"
+msgstr ""
+
+#: includes/class-readiness.php:2469
+msgid "Mixed (per-crawler rules differ)"
+msgstr ""
+
+#. translators: %s: comma-separated list of other AI crawler tokens.
+#: includes/class-readiness.php:2485
+#, php-format
+msgid "Other AI crawlers this site reports but does not group under an engine: %s. They are recorded in crawler analytics; set rules for them in SearchChamp."
+msgstr ""
+
+#: includes/class-readiness.php:2492
+msgid "Save AI engine access"
+msgstr ""
+
+#: includes/class-readiness.php:2509
+msgid "AI engine access saved. It is now reflected in this site’s robots.txt."
+msgstr ""
+
+#: includes/class-readiness.php:2515
+msgid "No change was made: SearchChamp manages this site’s AI-robots policy, so it can only be changed in SearchChamp."
+msgstr ""
+
+#: includes/class-readiness.php:2558
+msgid "Excellent"
+msgstr ""
+
+#: includes/class-readiness.php:2560
+msgid "Good"
+msgstr ""
+
+#: includes/class-readiness.php:2564
+msgid "Needs work"
+msgstr ""
+
+#: includes/class-readiness.php:2582
+msgid "Manage in Settings"
+msgstr ""
+
+#: includes/class-readiness.php:2596
+msgid "On"
+msgstr ""
+
+#: includes/class-readiness.php:2597
+msgid "Active"
+msgstr ""
+
+#: includes/class-readiness.php:2598
+msgid "Off"
+msgstr ""
+
+#: includes/class-readiness.php:2599
+msgid "Not provisioned"
+msgstr ""
+
+#: includes/class-readiness.php:2600
+msgid "Inert"
+msgstr ""
+
+#: includes/class-rollback.php:290
+msgid "Unexpected rollback response."
+msgstr ""
+
+#: includes/class-rollback.php:297
+msgid "This entry has no snapshot to restore."
+msgstr ""
+
+#: includes/class-rollback.php:302
+msgid "The post to restore no longer exists on this site."
+msgstr ""
+
+#: includes/class-security-center.php:40
+#: includes/class-security-center.php:41
+#: includes/class-security-center.php:207
+msgid "Security & Trust"
+msgstr ""
+
+#: includes/class-security-center.php:132
+msgid "Apply an approved SEO-meta fix."
+msgstr ""
+
+#: includes/class-security-center.php:133
+msgid "Resolve a URL to a post before a fix."
+msgstr ""
+
+#: includes/class-security-center.php:134
+msgid "Receive a Content Writer draft to publish."
+msgstr ""
+
+#: includes/class-security-center.php:135
+msgid "Receive a pushed llms.txt."
+msgstr ""
+
+#: includes/class-security-center.php:136
+msgid "Receive a pushed AI-robots policy."
+msgstr ""
+
+#: includes/class-security-center.php:137
+msgid "Receive pushed schema / entity config."
+msgstr ""
+
+#: includes/class-security-center.php:166
+msgid "When you connect, SearchChamp issues this site a private signing secret. It is stored here in WordPress and is never sent back to SearchChamp."
+msgstr ""
+
+#: includes/class-security-center.php:167
+msgid "Every request SearchChamp makes to this site is signed with that secret using HMAC-SHA256 over the exact request body plus a timestamp."
+msgstr ""
+
+#: includes/class-security-center.php:168
+msgid "This plugin re-computes the signature and rejects anything that does not match, is older than five minutes, or has already been seen — so a stolen or replayed request cannot change your site."
+msgstr ""
+
+#: includes/class-security-center.php:169
+msgid "If the same signing key is ever seen from a new network location within seconds, the plugin logs a security alert here so you can rotate the secret by reconnecting."
+msgstr ""
+
+#: includes/class-security-center.php:170
+msgid "Nothing SearchChamp applies is locked in: every change is plain WordPress data you own, and you can undo any of it at any time from Fix History — even after you disconnect."
+msgstr ""
+
+#: includes/class-security-center.php:209
+msgid "Exactly how SearchChamp authenticates to this site, which endpoints it uses, and any anomalies detected. Everything SearchChamp applies is plain WordPress data you own — and you can undo it anytime."
+msgstr ""
+
+#: includes/class-security-center.php:215
+msgid "How SearchChamp authenticates to this site"
+msgstr ""
+
+#: includes/class-security-center.php:225
+msgid "Signed request status"
+msgstr ""
+
+#: includes/class-security-center.php:229
+msgid "No signing secret is stored, so signed pushes will be rejected. Reconnect this site to reissue it."
+msgstr ""
+
+#: includes/class-security-center.php:235
+msgid "Endpoint"
+msgstr ""
+
+#: includes/class-security-center.php:236
+msgid "Signed"
+msgstr ""
+
+#: includes/class-security-center.php:237
+msgid "Timestamp"
+msgstr ""
+
+#: includes/class-security-center.php:238
+msgid "Replay-protected"
+msgstr ""
+
+#: includes/class-security-center.php:239
+msgid "Purpose"
+msgstr ""
+
+#: includes/class-security-center.php:245
+#: includes/class-security-center.php:247
+msgid "Yes"
+msgstr ""
+
+#: includes/class-security-center.php:245
+#: includes/class-security-center.php:247
+msgid "No"
+msgstr ""
+
+#: includes/class-security-center.php:246
+msgid "Required"
+msgstr ""
+
+#: includes/class-security-center.php:246
+msgid "Optional"
+msgstr ""
+
+#: includes/class-security-center.php:259
+msgid "Security alerts"
+msgstr ""
+
+#: includes/class-security-center.php:262
+msgid "No security anomalies have been detected. If the same signing key is ever seen from a new network location within seconds, it will be logged here."
+msgstr ""
+
+#. translators: %d: number of alerts
+#: includes/class-security-center.php:268
+#, php-format
+msgid "%d anomaly detected. Review the source IPs below and reconnect to rotate the signing secret if you do not recognise them."
+msgid_plural "%d anomalies detected. Review the source IPs below and reconnect to rotate the signing secret if you do not recognise them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-security-center.php:277
+msgid "Key fingerprint"
+msgstr ""
+
+#: includes/class-security-center.php:278
+msgid "Previous IP"
+msgstr ""
+
+#: includes/class-security-center.php:279
+msgid "New IP"
+msgstr ""
+
+#: includes/class-security-center.php:280
+msgid "Within"
+msgstr ""
+
+#. translators: %1$s: active SEO plugin name (Yoast SEO, Rank Math, …).
+#: includes/class-seo-host.php:464
+#, php-format
+msgid "%1$s is active and owns this page’s SEO output. SearchChamp writes your title, description, and focus keyword directly to %1$s so your edits take effect on the live page."
+msgstr ""
+
+#: includes/class-seo-meta.php:102
+#: includes/class-seo-meta.php:247
+msgid "Save SEO Fields"
+msgstr ""
+
+#: includes/class-seo-meta.php:104
+msgid "Saved ✓"
+msgstr ""
+
+#: includes/class-seo-meta.php:105
+msgid "Save failed"
+msgstr ""
+
+#: includes/class-seo-meta.php:107
+msgid "✓ Generated"
+msgstr ""
+
+#: includes/class-seo-meta.php:108
+msgid "Error:"
+msgstr ""
+
+#: includes/class-seo-meta.php:110
+#: assets/js/gutenberg-sidebar.js:93
+msgid "Request failed"
+msgstr ""
+
+#. translators: %1$d: current length, %2$d: max length
+#: includes/class-seo-meta.php:112
+#: includes/class-seo-meta.php:197
+#: includes/class-seo-meta.php:223
+#, php-format
+msgid "%1$d / %2$d characters"
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/class-seo-meta.php:158
+#, php-format
+msgid "Note: %s stores the focus keyword in its own table, so the keyword below is kept in SearchChamp only."
+msgstr ""
+
+#: includes/class-seo-meta.php:164
+#: assets/js/gutenberg-sidebar.js:291
+msgid "Focus Keyword"
+msgstr ""
+
+#: includes/class-seo-meta.php:172
+msgid "e.g. best SEO tools 2025"
+msgstr ""
+
+#: includes/class-seo-meta.php:175
+msgid "The primary keyword you are targeting for this post."
+msgstr ""
+
+#: includes/class-seo-meta.php:188
+msgid "Leave blank to use post title"
+msgstr ""
+
+#: includes/class-seo-meta.php:214
+msgid "Write a compelling description (150–160 characters)"
+msgstr ""
+
+#: includes/class-seo-meta.php:250
+#: assets/js/gutenberg-sidebar.js:392
+msgid "Generate All Empty Fields"
+msgstr ""
+
+#: includes/class-serp-preview.php:236
+msgid "Search result preview"
+msgstr ""
+
+#: includes/class-serp-preview.php:238
+#: assets/js/gutenberg-sidebar.js:257
+msgid "Desktop"
+msgstr ""
+
+#: includes/class-serp-preview.php:239
+#: assets/js/gutenberg-sidebar.js:262
+msgid "Mobile"
+msgstr ""
+
+#: includes/class-site-health.php:47
+msgid "SearchChamp SEO connection"
+msgstr ""
+
+#: includes/class-site-health.php:48
+msgid "SearchChamp SEO signing secret"
+msgstr ""
+
+#: includes/class-site-health.php:49
+msgid "SearchChamp SEO background tasks"
+msgstr ""
+
+#: includes/class-site-health.php:50
+msgid "SearchChamp SEO robots.txt policy"
+msgstr ""
+
+#: includes/class-site-health.php:51
+msgid "SearchChamp SEO Markdown library"
+msgstr ""
+
+#: includes/class-site-health.php:94
+msgid "SearchChamp SEO is connected"
+msgstr ""
+
+#: includes/class-site-health.php:95
+msgid "This site holds a valid SearchChamp Site Key, so SearchChamp can read your SEO data and push fixes you approve."
+msgstr ""
+
+#: includes/class-site-health.php:101
+msgid "SearchChamp SEO is not connected"
+msgstr ""
+
+#: includes/class-site-health.php:102
+msgid "No SearchChamp Site Key is stored, so SearchChamp cannot manage this site. Connect it under SearchChamp SEO settings."
+msgstr ""
+
+#: includes/class-site-health.php:116
+msgid "Signed-request verification is active"
+msgstr ""
+
+#: includes/class-site-health.php:117
+msgid "A shared signing secret is stored, so every fix SearchChamp pushes is HMAC-verified and replay-protected before it is applied."
+msgstr ""
+
+#: includes/class-site-health.php:125
+msgid "No signing secret is stored"
+msgstr ""
+
+#: includes/class-site-health.php:127
+msgid "This site is connected but has no signing secret, so signed pushes will be rejected. Reconnect under SearchChamp SEO settings to reissue it."
+msgstr ""
+
+#: includes/class-site-health.php:128
+msgid "No signing secret is stored because this site is not connected to SearchChamp yet."
+msgstr ""
+
+#: includes/class-site-health.php:141
+msgid "SearchChamp background tasks are scheduled"
+msgstr ""
+
+#: includes/class-site-health.php:142
+msgid "The daily maintenance job is scheduled — the connection heartbeat runs and old fix-history rows are pruned automatically."
+msgstr ""
+
+#: includes/class-site-health.php:148
+msgid "SearchChamp background tasks are not scheduled"
+msgstr ""
+
+#: includes/class-site-health.php:149
+msgid "The daily maintenance job is missing, so the heartbeat and fix-history pruning will not run. Deactivating and reactivating the plugin re-schedules it."
+msgstr ""
+
+#: includes/class-site-health.php:163
+msgid "robots.txt is served by WordPress"
+msgstr ""
+
+#: includes/class-site-health.php:164
+msgid "No physical robots.txt shadows WordPress, so any AI-access policy SearchChamp pushes is served correctly."
+msgstr ""
+
+#: includes/class-site-health.php:172
+msgid "A physical robots.txt is overriding your AI-access policy"
+msgstr ""
+
+#: includes/class-site-health.php:173
+msgid "A robots.txt file exists at the site root. WordPress never serves its own robots.txt when one exists, so the AI-access policy pushed from SearchChamp is inert. Remove the physical file or merge the rules into it."
+msgstr ""
+
+#: includes/class-site-health.php:179
+msgid "A physical robots.txt is present"
+msgstr ""
+
+#: includes/class-site-health.php:180
+msgid "A robots.txt file exists at the site root and no AI-access policy has been pushed, so nothing is being overridden."
+msgstr ""
+
+#: includes/class-site-health.php:194
+msgid "The Markdown converter library is installed"
+msgstr ""
+
+#: includes/class-site-health.php:195
+msgid "Composer dependencies are present, so Markdown twins are served as structured Markdown for AI crawlers."
+msgstr ""
+
+#: includes/class-site-health.php:203
+msgid "The Markdown converter library is missing"
+msgstr ""
+
+#: includes/class-site-health.php:204
+msgid "Markdown Twins is on but the Composer converter (vendor/) is missing, so every twin is served as flattened plain text. Run \"composer install --no-dev\" and redeploy."
+msgstr ""
+
+#: includes/class-site-health.php:210
+msgid "The Markdown converter library is not needed right now"
+msgstr ""
+
+#: includes/class-site-health.php:211
+msgid "Markdown Twins is off, so the Composer converter is not required."
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:152
+msgid "Score check failed"
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:175
+#: assets/js/gutenberg-sidebar.js:188
+msgid "AI generation failed"
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:218
+msgid "No API key configured. Go to SearchChamp SEO to connect."
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:229
+msgid "Content Score"
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:244
+msgid "Scoring…"
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:245
+msgid "Analyze Content"
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:251
+msgid "Search Preview"
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:285
+msgid "Add a meta description to preview it here."
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:295
+msgid "Target Keyword"
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:298
+msgid "e.g. best seo tools dubai"
+msgstr ""
+
+#. translators: 1: current character count, 2: maximum characters.
+#: assets/js/gutenberg-sidebar.js:320
+#, js-format
+msgid "Meta Title (%1$d / %2$d)"
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:323
+msgid "SEO meta title…"
+msgstr ""
+
+#. translators: %d: maximum characters.
+#: assets/js/gutenberg-sidebar.js:328
+#: assets/js/gutenberg-sidebar.js:363
+#, js-format
+msgid "Too long — trim to %d characters."
+msgstr ""
+
+#. translators: 1: lower bound, 2: upper bound, in characters.
+#: assets/js/gutenberg-sidebar.js:332
+#: assets/js/gutenberg-sidebar.js:367
+#, js-format
+msgid "A bit short — aim for %1$d–%2$d characters."
+msgstr ""
+
+#. translators: 1: current character count, 2: maximum characters.
+#: assets/js/gutenberg-sidebar.js:355
+#, js-format
+msgid "Meta Description (%1$d / %2$d)"
+msgstr ""
+
+#: assets/js/gutenberg-sidebar.js:359
+msgid "SEO meta description…"
+msgstr ""

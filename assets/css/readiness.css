@@ -1,0 +1,181 @@
+/**
+ * Atlio SEO — AI Search Readiness panel styles.
+ *
+ * Layers on top of assets/css/admin.css (which owns the CSS custom properties +
+ * the .atlio-badge / .atlio-card primitives). Kept token-driven; no scattered
+ * hex beyond falling back to admin.css variables.
+ */
+
+.atlio-readiness__lede {
+	max-width: 70ch;
+	margin: 0 0 1.25em;
+}
+
+.atlio-feature-head {
+	display: flex;
+	align-items: center;
+	gap: 0.75em;
+	margin: 1.75em 0 0.25em;
+	flex-wrap: wrap;
+}
+
+.atlio-feature-head h2 {
+	margin: 0;
+	font-size: 1.05em;
+}
+
+.atlio-feature-head .atlio-manage-link {
+	margin-left: auto;
+	font-size: 0.85em;
+	text-decoration: none;
+}
+
+.atlio-readback {
+	margin: 0 0 0.5em;
+	padding-left: 0.25em;
+}
+
+.atlio-checkbox-row {
+	display: inline-block;
+	margin-right: 1.25em;
+	margin-bottom: 0.35em;
+}
+
+/* The monospace preview/code box, shared by the robots.txt block (<pre>) and the
+ * llms.txt preview (<textarea>).
+ *
+ * DO NOT merge this rule with the `[hidden]` rule below, and DO NOT insert another
+ * selector between `.atlio-code-block,` and `.atlio-llms-preview`. That is exactly
+ * how spec-004 follow-up 418eeed broke this: it inserted `.atlio-llms-preview[hidden]`
+ * *between* the two comma-joined selectors, which silently moved `.atlio-code-block`
+ * out of this box rule and INTO the display:none rule — so the robots.txt block
+ * computed display:none at every breakpoint and its label rendered orphaned above
+ * nothing. Pinned by tests/Unit/ReadinessCssContractTest.php. */
+.atlio-code-block,
+.atlio-llms-preview {
+	display: block;
+	width: 100%;
+	max-width: 70ch;
+	box-sizing: border-box;
+	font-family: Menlo, Consolas, monospace;
+	font-size: 0.85em;
+	white-space: pre;
+	overflow-x: auto;
+	padding: 0.75em 1em;
+	background: var(--atlio-surface-alt, #f6f7f7);
+	border: 1px solid var(--atlio-border, #dcdcde);
+	border-radius: 4px;
+}
+
+/* The `hidden` ATTRIBUTE must win over the box rule above. `[hidden]{display:none}`
+ * is a UA style, so a bare class selector out-specifies it and the llms.txt textarea
+ * rendered as a permanently-visible empty box until it was generated into (found live
+ * on harbor.studiokit.cc during spec-004 verification; the markup has carried `hidden`
+ * since 0.4.2, so only the CSS was ever wrong). Both classes are covered here — an
+ * attribute selector is 0-2-0 against the box rule's 0-1-0, so this wins regardless of
+ * source order, and being second makes that obvious to the next reader. */
+.atlio-code-block[hidden],
+.atlio-llms-preview[hidden] {
+	display: none;
+}
+
+.atlio-list {
+	margin: 0.25em 0 0.75em 1.25em;
+	list-style: disc;
+	word-break: break-all;
+}
+
+.atlio-selftest-results {
+	margin-top: 1em;
+}
+
+.atlio-selftest-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.atlio-selftest-row {
+	padding: 0.5em 0;
+	border-bottom: 1px solid var(--atlio-border, #dcdcde);
+	line-height: 1.5;
+}
+
+.atlio-selftest-row:last-child {
+	border-bottom: none;
+}
+
+.atlio-selftest-detail {
+	color: var(--atlio-muted, #646970);
+}
+
+.atlio-selftest-cache,
+.atlio-selftest-cachewarn {
+	margin-left: 0.5em;
+}
+
+.atlio-selftest-cachewarn {
+	margin-top: 0.75em;
+	font-style: italic;
+}
+
+/* ---------------------------------------------------------------------------
+ * AI Search Readiness score + per-engine controls (spec-004 / WP-03).
+ * Uses the shared admin.css custom properties only — no literal brand colours.
+ * ------------------------------------------------------------------------- */
+
+.atlio-readiness-score__total {
+	margin: 0.25em 0 1em;
+	font-size: 2em;
+	font-weight: 600;
+	line-height: 1.1;
+}
+
+.atlio-readiness-signals {
+	margin-bottom: 1em;
+}
+
+.atlio-readiness-hints {
+	margin: 0.5em 0 1em 1.5em;
+	line-height: 1.6;
+}
+
+.atlio-readiness-hints__gain {
+	margin-left: 0.4em;
+	color: var(--atlio-muted, #646970);
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+.atlio-engines-form {
+	margin-top: 1em;
+}
+
+.atlio-engines code {
+	font-size: 0.85em;
+	word-break: break-word;
+}
+
+/* A locked (Atlio-managed) control must LOOK inert, not merely be inert. */
+.atlio-engines select[disabled] {
+	cursor: not-allowed;
+	opacity: 0.7;
+}
+
+.atlio-beacon-stats {
+	margin-top: 0.75em;
+}
+
+.atlio-beacon-stats table {
+	margin-top: 0.5em;
+}
+
+@media screen and (max-width: 782px) {
+	.atlio-readiness-score__total {
+		font-size: 1.6em;
+	}
+
+	.atlio-engines code {
+		font-size: 0.8em;
+	}
+}

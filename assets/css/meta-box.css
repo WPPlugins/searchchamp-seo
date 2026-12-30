@@ -1,0 +1,22 @@
+/**
+ * SearchChamp SEO — classic-editor meta box.
+ *
+ * Replaces the previously-inline <style> block that AtlioSEO_Meta printed from
+ * `admin_head` (wordpress.org review round 1, item 2). Enqueued by
+ * AtlioSEO_Meta::enqueue_assets() on the post editor only.
+ */
+
+.atlio-seo-meta-box .atlio-seo-field {
+	margin-bottom: 14px;
+}
+
+.atlio-seo-meta-box .atlio-seo-field label {
+	display: block;
+	margin-bottom: 4px;
+}
+
+.atlio-seo-meta-box .atlio-seo-field .description {
+	font-size: 12px;
+	color: #757575;
+	margin-top: 4px;
+}

@@ -1,0 +1,226 @@
+/**
+ * Atlio SEO — admin settings screen styles.
+ *
+ * All colours are defined ONCE as CSS custom properties on the root and
+ * referenced via var() everywhere else — no hardcoded hex is scattered through
+ * the rules. Adjusting the palette is a single-block change.
+ */
+
+.atlio-seo-admin {
+	--atlio-ember-rose: #e11d48;
+	--atlio-ember-orange: #f97316;
+	--atlio-ember-gold: #f59e0b;
+	--atlio-ok: #15803d;
+	--atlio-ok-bg: #ecfdf5;
+	--atlio-warn: #b45309;
+	--atlio-warn-bg: #fffbeb;
+	--atlio-error: #dc2626;
+	--atlio-error-bg: #fef2f2;
+	--atlio-muted: #64748b;
+	--atlio-border: #dcdcde;
+	--atlio-surface: #ffffff;
+	--atlio-surface-alt: #f8fafc;
+	--atlio-text: #1e293b;
+	--atlio-radius: 8px;
+}
+
+.atlio-seo-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+/* ── Cards ─────────────────────────────────────────────────────────────── */
+
+.atlio-card {
+	background: var(--atlio-surface);
+	border: 1px solid var(--atlio-border);
+	border-radius: var(--atlio-radius);
+	padding: 20px 22px;
+	margin: 16px 0 24px;
+	max-width: 760px;
+	box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+}
+
+.atlio-card--connected {
+	border-left: 4px solid var(--atlio-ember-orange);
+}
+
+.atlio-card--connect {
+	border-left: 4px solid var(--atlio-ember-rose);
+	background: var(--atlio-surface-alt);
+}
+
+.atlio-card__header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 12px;
+}
+
+.atlio-card__title {
+	margin: 0;
+	font-size: 16px;
+	color: var(--atlio-text);
+}
+
+/* ── Badges ────────────────────────────────────────────────────────────── */
+
+.atlio-badge {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.6;
+	color: var(--atlio-surface);
+}
+
+.atlio-badge--ok { background: var(--atlio-ok); }
+.atlio-badge--pending { background: var(--atlio-gold, var(--atlio-ember-gold)); }
+.atlio-badge--error { background: var(--atlio-error); }
+.atlio-badge--muted { background: var(--atlio-muted); }
+
+/* ── Health grid ───────────────────────────────────────────────────────── */
+
+.atlio-healthgrid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+	gap: 14px 24px;
+	margin: 0;
+}
+
+.atlio-healthgrid__item dt {
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: var(--atlio-muted);
+	margin: 0 0 2px;
+}
+
+.atlio-healthgrid__item dd {
+	margin: 0;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--atlio-text);
+	word-break: break-word;
+}
+
+/* ── Connect steps ─────────────────────────────────────────────────────── */
+
+.atlio-steps {
+	margin: 0 0 8px 18px;
+	padding: 0;
+	color: var(--atlio-text);
+}
+
+.atlio-steps li { margin-bottom: 4px; }
+
+.atlio-hint { color: var(--atlio-warn); font-weight: 600; }
+.atlio-hint--error { color: var(--atlio-error); }
+
+/* ── Notes / inline status ─────────────────────────────────────────────── */
+
+.atlio-note--ok { color: var(--atlio-ok); }
+.atlio-note--warn { color: var(--atlio-warn); }
+
+.atlio-inline-status {
+	margin-left: 12px;
+	font-weight: 600;
+}
+
+.atlio-inline-status.is-ok { color: var(--atlio-ok); }
+.atlio-inline-status.is-pending { color: var(--atlio-warn); }
+.atlio-inline-status.is-error { color: var(--atlio-error); }
+.atlio-inline-status.is-muted { color: var(--atlio-muted); }
+
+/* ── Advanced disclosure ───────────────────────────────────────────────── */
+
+.atlio-advanced {
+	margin: 8px 0 4px;
+	max-width: 760px;
+}
+
+.atlio-advanced__toggle {
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.atlio-advanced__body {
+	border-left: 3px solid var(--atlio-border);
+	padding-left: 16px;
+	margin-top: 4px;
+}
+
+/* ── Share image preview ───────────────────────────────────────────────── */
+
+.atlio-share-preview {
+	margin-top: 8px;
+	max-width: 240px;
+	height: auto;
+	border: 1px solid var(--atlio-border);
+	border-radius: 4px;
+}
+
+.atlio-hidden { display: none; }
+
+.atlio-dismiss-link { margin-left: 8px; }
+
+/* Fix History — before → after diff + reversible undo (chunk 12) */
+.atlio-diff { font-size: 12px; line-height: 1.5; }
+.atlio-diff del { color: #b32020; text-decoration: line-through; opacity: 0.85; }
+.atlio-diff ins { color: #0a7a29; text-decoration: none; }
+.atlio-diff-arrow { color: #8c8f94; margin: 0 2px; }
+.atlio-fix-undo[aria-disabled="true"] { opacity: 0.6; pointer-events: none; }
+
+/* ── Horizontally scrollable table wrapper ──────────────────────────────────
+ *
+ * TWO CONSUMERS, arrived at independently and merged into one rule:
+ *
+ *  - Fix History (spec-007 D-OVERFLOW, below) — 8 columns; at 500px every
+ *    [data-testid=atlio-fix-undo] button sat past the viewport edge.
+ *  - Security & Trust (spec-008 DEF-3) — 5 columns; at a true 375px viewport the
+ *    document measured clientWidth 375 / scrollWidth 406 and the "Purpose" column
+ *    clipped to "Purpo". That screen ALSO had to start enqueueing admin.css at
+ *    all — it was the only plugin screen that never did, which is why its cards
+ *    rendered unstyled too. Verified live at 375/768/1280: page scrollWidth now
+ *    equals clientWidth at every breakpoint and the table scrolls inside its own
+ *    container.
+ *
+ * Containing the overflow (rather than hiding columns outright) keeps every column
+ * reachable at every width and leaves the desktop layout untouched.
+ */
+/* spec-007 D-OVERFLOW — the Fix History table has 8 columns, and `widefat fixed`
+ * cannot shrink the URL cell and the Undo button below their intrinsic widths. At
+ * 500px that pushed 18 elements — including EVERY [data-testid=atlio-fix-undo]
+ * button — past the viewport (right=503 vs vw=500), so the primary rollback
+ * affordance was clipped and unreachable. Core's edit.php avoids this with
+ * responsive column-hiding CSS the plugin does not inherit.
+ *
+ * Containing the overflow in a scroll container (rather than hiding columns) keeps
+ * every column reachable at every width and leaves the desktop layout untouched. */
+.atlio-table-scroll {
+	overflow-x: auto;
+	max-width: 100%;
+	-webkit-overflow-scrolling: touch;
+}
+
+/* …and below wp-admin's own narrow breakpoint, drop the three lowest-value columns
+ * so the row actually FITS, exactly as core's list tables do. The scroll container
+ * above stops the page overflowing; on its own it still left every Undo button 3px
+ * past the viewport edge, reachable only by scrolling sideways — which is not an
+ * acceptable state for the primary rollback affordance. Received / Page URL /
+ * Issue Type / Status / Undo are what a narrow screen needs; the full detail is one
+ * tap away in the CSV export and at any wider width. */
+@media screen and (max-width: 782px) {
+	.atlio-table-scroll .atlio-col-value,
+	.atlio-table-scroll .atlio-col-change,
+	.atlio-table-scroll .atlio-col-reason {
+		display: none;
+	}
+
+	/* A long URL is the other thing that pushes the row wide. */
+	.atlio-table-scroll .atlio-col-url {
+		word-break: break-all;
+	}
+}
